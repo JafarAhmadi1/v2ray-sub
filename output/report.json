@@ -1,0 +1,294 @@
+{
+ "updated": "2026-12-13T15:27:55+00:00",
+ "tested": 210,
+ "working_on_github": 25,
+ "per_operator": {
+  "mci": 0,
+  "irancell": 0,
+  "tci": 0,
+  "rightel": 0
+ },
+ "per_type": {
+  "reality": 18,
+  "grpc": 3,
+  "other": 2,
+  "cdn-ws": 2
+ },
+ "configs": {
+  "0e59589f8b1d": {
+   "name": "[MCI➖ IRC➖ TCI➖ RTL➖] reality | vless-tcp-reality",
+   "category": "reality",
+   "github_ms": 102,
+   "operators": {
+    "mci": null,
+    "irancell": null,
+    "tci": null,
+    "rightel": null
+   }
+  },
+  "5d83f92f659f": {
+   "name": "[MCI➖ IRC➖ TCI➖ RTL➖] grpc | vless-grpc-tls",
+   "category": "grpc",
+   "github_ms": 141,
+   "operators": {
+    "mci": null,
+    "irancell": null,
+    "tci": null,
+    "rightel": null
+   }
+  },
+  "c1950fc4b068": {
+   "name": "[MCI➖ IRC➖ TCI➖ RTL➖] grpc | vless-grpc-tls",
+   "category": "grpc",
+   "github_ms": 249,
+   "operators": {
+    "mci": null,
+    "irancell": null,
+    "tci": null,
+    "rightel": null
+   }
+  },
+  "af92c654224c": {
+   "name": "[MCI➖ IRC➖ TCI➖ RTL➖] reality | vless-tcp-reality",
+   "category": "reality",
+   "github_ms": 294,
+   "operators": {
+    "mci": null,
+    "irancell": null,
+    "tci": null,
+    "rightel": null
+   }
+  },
+  "eafe436984c7": {
+   "name": "[MCI➖ IRC➖ TCI➖ RTL➖] reality | vless-tcp-reality",
+   "category": "reality",
+   "github_ms": 303,
+   "operators": {
+    "mci": null,
+    "irancell": null,
+    "tci": null,
+    "rightel": null
+   }
+  },
+  "20b821c928f3": {
+   "name": "[MCI➖ IRC➖ TCI➖ RTL➖] reality | vless-tcp-reality",
+   "category": "reality",
+   "github_ms": 323,
+   "operators": {
+    "mci": null,
+    "irancell": null,
+    "tci": null,
+    "rightel": null
+   }
+  },
+  "8be5b726adcb": {
+   "name": "[MCI➖ IRC➖ TCI➖ RTL➖] reality | vless-tcp-reality",
+   "category": "reality",
+   "github_ms": 325,
+   "operators": {
+    "mci": null,
+    "irancell": null,
+    "tci": null,
+    "rightel": null
+   }
+  },
+  "839fe456c138": {
+   "name": "[MCI➖ IRC➖ TCI➖ RTL➖] reality | vless-tcp-reality",
+   "category": "reality",
+   "github_ms": 333,
+   "operators": {
+    "mci": null,
+    "irancell": null,
+    "tci": null,
+    "rightel": null
+   }
+  },
+  "f918db84fc5c": {
+   "name": "[MCI➖ IRC➖ TCI➖ RTL➖] reality | vless-tcp-reality",
+   "category": "reality",
+   "github_ms": 333,
+   "operators": {
+    "mci": null,
+    "irancell": null,
+    "tci": null,
+    "rightel": null
+   }
+  },
+  "b93951b732c0": {
+   "name": "[MCI➖ IRC➖ TCI➖ RTL➖] reality | vless-tcp-reality",
+   "category": "reality",
+   "github_ms": 337,
+   "operators": {
+    "mci": null,
+    "irancell": null,
+    "tci": null,
+    "rightel": null
+   }
+  },
+  "90852a2f9ccc": {
+   "name": "[MCI➖ IRC➖ TCI➖ RTL➖] other | vless-tcp-tls",
+   "category": "other",
+   "github_ms": 414,
+   "operators": {
+    "mci": null,
+    "irancell": null,
+    "tci": null,
+    "rightel": null
+   }
+  },
+  "7b14ef5928cd": {
+   "name": "[MCI➖ IRC➖ TCI➖ RTL➖] reality | vless-tcp-reality",
+   "category": "reality",
+   "github_ms": 447,
+   "operators": {
+    "mci": null,
+    "irancell": null,
+    "tci": null,
+    "rightel": null
+   }
+  },
+  "67e1284794fa": {
+   "name": "[MCI➖ IRC➖ TCI➖ RTL➖] reality | vless-tcp-reality",
+   "category": "reality",
+   "github_ms": 449,
+   "operators": {
+    "mci": null,
+    "irancell": null,
+    "tci": null,
+    "rightel": null
+   }
+  },
+  "bf6aed3417ea": {
+   "name": "[MCI➖ IRC➖ TCI➖ RTL➖] reality | vless-tcp-reality",
+   "category": "reality",
+   "github_ms": 471,
+   "operators": {
+    "mci": null,
+    "irancell": null,
+    "tci": null,
+    "rightel": null
+   }
+  },
+  "fdc9297e976d": {
+   "name": "[MCI➖ IRC➖ TCI➖ RTL➖] reality | vless-tcp-reality",
+   "category": "reality",
+   "github_ms": 487,
+   "operators": {
+    "mci": null,
+    "irancell": null,
+    "tci": null,
+    "rightel": null
+   }
+  },
+  "40a3733cbe78": {
+   "name": "[MCI➖ IRC➖ TCI➖ RTL➖] reality | vless-tcp-reality",
+   "category": "reality",
+   "github_ms": 596,
+   "operators": {
+    "mci": null,
+    "irancell": null,
+    "tci": null,
+    "rightel": null
+   }
+  },
+  "7a6d4b18b477": {
+   "name": "[MCI➖ IRC➖ TCI➖ RTL➖] reality | vless-tcp-reality",
+   "category": "reality",
+   "github_ms": 631,
+   "operators": {
+    "mci": null,
+    "irancell": null,
+    "tci": null,
+    "rightel": null
+   }
+  },
+  "81a002ecad9b": {
+   "name": "[MCI➖ IRC➖ TCI➖ RTL➖] grpc | vless-grpc-tls",
+   "category": "grpc",
+   "github_ms": 657,
+   "operators": {
+    "mci": null,
+    "irancell": null,
+    "tci": null,
+    "rightel": null
+   }
+  },
+  "112fdc3f1496": {
+   "name": "[MCI➖ IRC➖ TCI➖ RTL➖] cdn-ws | vless-ws-tls",
+   "category": "cdn-ws",
+   "github_ms": 767,
+   "operators": {
+    "mci": null,
+    "irancell": null,
+    "tci": null,
+    "rightel": null
+   }
+  },
+  "185ecc2efaeb": {
+   "name": "[MCI➖ IRC➖ TCI➖ RTL➖] reality | vless-tcp-reality",
+   "category": "reality",
+   "github_ms": 776,
+   "operators": {
+    "mci": null,
+    "irancell": null,
+    "tci": null,
+    "rightel": null
+   }
+  },
+  "d75e40f5ea86": {
+   "name": "[MCI➖ IRC➖ TCI➖ RTL➖] other | vless-tcp-tls",
+   "category": "other",
+   "github_ms": 809,
+   "operators": {
+    "mci": null,
+    "irancell": null,
+    "tci": null,
+    "rightel": null
+   }
+  },
+  "6c4a459cb373": {
+   "name": "[MCI➖ IRC➖ TCI➖ RTL➖] reality | vless-tcp-reality",
+   "category": "reality",
+   "github_ms": 809,
+   "operators": {
+    "mci": null,
+    "irancell": null,
+    "tci": null,
+    "rightel": null
+   }
+  },
+  "f42215391837": {
+   "name": "[MCI➖ IRC➖ TCI➖ RTL➖] reality | vless-tcp-reality",
+   "category": "reality",
+   "github_ms": 1532,
+   "operators": {
+    "mci": null,
+    "irancell": null,
+    "tci": null,
+    "rightel": null
+   }
+  },
+  "6b155a7add98": {
+   "name": "[MCI➖ IRC➖ TCI➖ RTL➖] cdn-ws | vless-ws-tls",
+   "category": "cdn-ws",
+   "github_ms": 3316,
+   "operators": {
+    "mci": null,
+    "irancell": null,
+    "tci": null,
+    "rightel": null
+   }
+  },
+  "cc7010ce5530": {
+   "name": "[MCI➖ IRC➖ TCI➖ RTL➖] reality | vless-tcp-reality",
+   "category": "reality",
+   "github_ms": 4742,
+   "operators": {
+    "mci": null,
+    "irancell": null,
+    "tci": null,
+    "rightel": null
+   }
+  }
+ }
+}
