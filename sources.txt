@@ -1,0 +1,3 @@
+# هر خط یک لینک اشتراک (subscription) عمومی. خطوط با # نادیده گرفته می‌شن.
+# لینک raw فایل‌های txt توی گیت‌هاب یا لینک‌های sub رو اینجا بذار، مثلا:
+# https://raw.githubusercontent.com/USER/REPO/main/sub.txt
