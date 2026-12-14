@@ -314,7 +314,9 @@ def cmd_ci(args):
     results = run_tests(items, args.xray, args.workers)
     good = sorted([(p, ms) for p, (ok, ms) in zip(items, results) if ok], key=lambda x: x[1])
     print("working:", len(good))
-
+    if not good:
+        print("0 working configs, keeping previous output")
+        return
     ops = load_ops()
     all_lines, per_op, per_cat, universal, meta = [], {o: [] for o in OPERATORS}, {}, [], {}
     for p, ms in good:
