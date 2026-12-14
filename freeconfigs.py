@@ -24,7 +24,7 @@ OPERATORS = {
 TEST_URLS = ["http://www.gstatic.com/generate_204", "http://cp.cloudflare.com/generate_204"]
 STALE = timedelta(days=3)  # نتیجه تست اپراتور بعد از ۳ روز منقضی می‌شه
 SCHEMES = ("vmess://", "vless://", "trojan://", "ss://")
-SYM = {True: "✅", False: "❌", None: "➖"}
+SYM = {True: "✓", False: "✗", None: "-"}
 USE = {
     "reality": "reality (پایدار / ضدفیلتر)",
     "cdn-ws": "cdn-ws (وب‌گردی / CDN)",
@@ -320,8 +320,9 @@ def cmd_ci(args):
     for p, ms in good:
         k, cat = p["key"], category(p)
         st = {o: status(ops, o, k) for o in OPERATORS}
-        tag = " ".join(f"{OPERATORS[o]}{SYM[st[o]]}" for o in OPERATORS)
-        name = f"[{tag}] {USE[cat].split(' ')[0]} | {p['proto']}-{p['net']}-{p['sec']}"
+        tested = [f"{OPERATORS[o]}{SYM[st[o]]}" for o in OPERATORS if st[o] is not None]
+        prefix = f"[{' '.join(tested)}] " if tested else ""
+        name = f"{prefix}{USE[cat].split(' ')[0]} | {p['proto']}-{p['net']}-{p['sec']}"
         line = set_name(p["link"], name)
         all_lines.append(line)
         per_cat.setdefault(cat, []).append(line)
