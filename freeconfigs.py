@@ -6,7 +6,7 @@
 حالت local : روی گوشی/لپ‌تاپ/سرور *داخل ایران* و روی اینترنت همون اپراتور اجرا می‌شه.
              نتیجه رو توی operators/<operator>.json ذخیره می‌کنه (بعدش commit/push).
 """
-import argparse, base64, hashlib, json, os, random, shutil, socket, subprocess
+import argparse, base64, hashlib, ipaddress, json, os, random, shutil, socket, subprocess
 import tempfile, time, urllib.parse as up, urllib.request
 from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timezone, timedelta
@@ -25,14 +25,6 @@ TEST_URLS = ["http://www.gstatic.com/generate_204", "http://cp.cloudflare.com/ge
 STALE = timedelta(days=3)  # نتیجه تست اپراتور بعد از ۳ روز منقضی می‌شه
 SCHEMES = ("vmess://", "vless://", "trojan://", "ss://")
 SYM = {True: "✓", False: "✗", None: "-"}
-USE = {
-    "reality": "reality (پایدار / ضدفیلتر)",
-    "cdn-ws": "cdn-ws (وب‌گردی / CDN)",
-    "grpc": "grpc (اتصال طولانی / تماس)",
-    "trojan": "trojan (عمومی)",
-    "ss": "shadowsocks (سبک)",
-    "other": "other",
-}
 
 
 def b64d(s):
@@ -127,6 +119,65 @@ def category(p):
     if p["proto"] == "trojan":
         return "trojan"
     return "other"
+
+
+def hint_of(p, cat):
+    if p["sec"] == "reality":
+        return "Reality"
+    if cat == "cdn-ws":
+        return "CDN"
+    if p["sec"] == "tls":
+        return "TLS"
+    if p["proto"] != "ss" and p["sec"] in ("none", ""):
+        return "NoTLS"
+    return ""
+
+
+# ---------------------------------------------------------------- تشخیص کشور
+def resolve_ip(addr):
+    addr = addr.strip().strip("[]")
+    try:
+        ipaddress.ip_address(addr)
+        return addr
+    except ValueError:
+        pass
+    try:
+        return socket.getaddrinfo(addr, None, socket.AF_UNSPEC, socket.SOCK_STREAM)[0][4][0]
+    except Exception:
+        return None
+
+
+def flag_of(cc):
+    if not cc or len(cc) != 2 or not cc.isalpha():
+        return "🌐"
+    cc = cc.upper()
+    return "".join(chr(0x1F1E6 + ord(c) - ord("A")) for c in cc) + " " + cc
+
+
+def lookup_countries(configs):
+    addrs = list({p["addr"] for p in configs})
+    with ThreadPoolExecutor(16) as ex:
+        addr_ip = dict(zip(addrs, ex.map(resolve_ip, addrs)))
+    ips = list({ip for ip in addr_ip.values() if ip})
+    ip_cc = {}
+    for i in range(0, len(ips), 100):
+        chunk = ips[i:i + 100]
+        try:
+            body = json.dumps([{"query": ip, "fields": "query,countryCode"} for ip in chunk]).encode()
+            req = urllib.request.Request(
+                "http://ip-api.com/batch",
+                data=body,
+                headers={"Content-Type": "application/json", "User-Agent": "Mozilla/5.0"},
+            )
+            with urllib.request.urlopen(req, timeout=15) as r:
+                for item in json.loads(r.read().decode("utf-8", "ignore")):
+                    if item.get("countryCode"):
+                        ip_cc[item["query"]] = item["countryCode"].upper()
+        except Exception as e:
+            print("GEOIP WARN:", e)
+        if i + 100 < len(ips):
+            time.sleep(1)
+    return {p["addr"]: ip_cc.get(addr_ip.get(p["addr"]), "") for p in configs}
 
 
 # ---------------------------------------------------------------- ساخت outbound xray
@@ -317,14 +368,22 @@ def cmd_ci(args):
     if not good:
         print("0 working configs, keeping previous output")
         return
+
+    countries = lookup_countries([p for p, _ in good])
     ops = load_ops()
     all_lines, per_op, per_cat, universal, meta = [], {o: [] for o in OPERATORS}, {}, [], {}
     for p, ms in good:
         k, cat = p["key"], category(p)
+        cc = countries.get(p["addr"], "")
         st = {o: status(ops, o, k) for o in OPERATORS}
         tested = [f"{OPERATORS[o]}{SYM[st[o]]}" for o in OPERATORS if st[o] is not None]
-        prefix = f"[{' '.join(tested)}] " if tested else ""
-        name = f"{prefix}{USE[cat].split(' ')[0]} | {p['proto']}-{p['net']}-{p['sec']}"
+        parts = [flag_of(cc)]
+        hint = hint_of(p, cat)
+        if hint:
+            parts.append(hint)
+        name = " · ".join(parts)
+        if tested:
+            name += f" [{' '.join(tested)}]"
         line = set_name(p["link"], name)
         all_lines.append(line)
         per_cat.setdefault(cat, []).append(line)
@@ -333,7 +392,7 @@ def cmd_ci(args):
                 per_op[o].append(line)
         if all(st[o] for o in OPERATORS):
             universal.append(line)
-        meta[k] = {"name": name, "category": cat, "github_ms": ms, "operators": st}
+        meta[k] = {"name": name, "country": cc, "category": cat, "github_ms": ms, "operators": st}
 
     write_list(OUT / "all.txt", all_lines)
     write_list(OUT / "universal.txt", universal)
