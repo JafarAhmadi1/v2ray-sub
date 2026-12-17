@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-17T12:24:42+00:00",
+ "updated": "2026-12-17T21:48:33+00:00",
  "tested": 214,
- "working_on_github": 24,
+ "working_on_github": 22,
  "per_operator": {
   "mci": 0,
   "irancell": 0,
@@ -9,17 +9,29 @@
   "rightel": 0
  },
  "per_type": {
-  "grpc": 3,
-  "reality": 19,
+  "grpc": 4,
+  "reality": 16,
   "cdn-ws": 1,
   "other": 1
  },
  "configs": {
+  "c1950fc4b068": {
+   "name": "🇵🇱 PL · TLS",
+   "country": "PL",
+   "category": "grpc",
+   "github_ms": 159,
+   "operators": {
+    "mci": null,
+    "irancell": null,
+    "tci": null,
+    "rightel": null
+   }
+  },
   "5d83f92f659f": {
    "name": "🇩🇪 DE · TLS",
    "country": "DE",
    "category": "grpc",
-   "github_ms": 114,
+   "github_ms": 165,
    "operators": {
     "mci": null,
     "irancell": null,
@@ -31,55 +43,7 @@
    "name": "🇩🇪 DE · TLS",
    "country": "DE",
    "category": "grpc",
-   "github_ms": 237,
-   "operators": {
-    "mci": null,
-    "irancell": null,
-    "tci": null,
-    "rightel": null
-   }
-  },
-  "f918db84fc5c": {
-   "name": "🇳🇱 NL · Reality",
-   "country": "NL",
-   "category": "reality",
-   "github_ms": 297,
-   "operators": {
-    "mci": null,
-    "irancell": null,
-    "tci": null,
-    "rightel": null
-   }
-  },
-  "4dd4da876fc3": {
-   "name": "🇳🇱 NL · Reality",
-   "country": "NL",
-   "category": "reality",
-   "github_ms": 303,
-   "operators": {
-    "mci": null,
-    "irancell": null,
-    "tci": null,
-    "rightel": null
-   }
-  },
-  "c865009faf4f": {
-   "name": "🇳🇱 NL · Reality",
-   "country": "NL",
-   "category": "reality",
-   "github_ms": 314,
-   "operators": {
-    "mci": null,
-    "irancell": null,
-    "tci": null,
-    "rightel": null
-   }
-  },
-  "8913efa46ce5": {
-   "name": "🇮🇪 IE · Reality",
-   "country": "IE",
-   "category": "reality",
-   "github_ms": 317,
+   "github_ms": 236,
    "operators": {
     "mci": null,
     "irancell": null,
@@ -91,7 +55,7 @@
    "name": "🇺🇸 US · Reality",
    "country": "US",
    "category": "reality",
-   "github_ms": 317,
+   "github_ms": 397,
    "operators": {
     "mci": null,
     "irancell": null,
@@ -99,11 +63,23 @@
     "rightel": null
    }
   },
-  "5c7b957d278b": {
-   "name": "🇩🇪 DE · Reality",
-   "country": "DE",
+  "f918db84fc5c": {
+   "name": "🇳🇱 NL · Reality",
+   "country": "NL",
    "category": "reality",
-   "github_ms": 319,
+   "github_ms": 400,
+   "operators": {
+    "mci": null,
+    "irancell": null,
+    "tci": null,
+    "rightel": null
+   }
+  },
+  "4dd4da876fc3": {
+   "name": "🇳🇱 NL · Reality",
+   "country": "NL",
+   "category": "reality",
+   "github_ms": 401,
    "operators": {
     "mci": null,
     "irancell": null,
@@ -115,7 +91,7 @@
    "name": "🇲🇩 MD · Reality",
    "country": "MD",
    "category": "reality",
-   "github_ms": 324,
+   "github_ms": 407,
    "operators": {
     "mci": null,
     "irancell": null,
@@ -123,155 +99,11 @@
     "rightel": null
    }
   },
-  "fb57796bd55d": {
-   "name": "🇫🇷 FR · Reality",
-   "country": "FR",
-   "category": "reality",
-   "github_ms": 330,
-   "operators": {
-    "mci": null,
-    "irancell": null,
-    "tci": null,
-    "rightel": null
-   }
-  },
-  "aef796bc8fc6": {
-   "name": "🇫🇮 FI · Reality",
-   "country": "FI",
-   "category": "reality",
-   "github_ms": 402,
-   "operators": {
-    "mci": null,
-    "irancell": null,
-    "tci": null,
-    "rightel": null
-   }
-  },
-  "1d39656f116d": {
-   "name": "🇩🇪 DE · CDN",
-   "country": "DE",
-   "category": "cdn-ws",
-   "github_ms": 445,
-   "operators": {
-    "mci": null,
-    "irancell": null,
-    "tci": null,
-    "rightel": null
-   }
-  },
-  "bf6aed3417ea": {
-   "name": "🇹🇷 TR · Reality",
-   "country": "TR",
-   "category": "reality",
-   "github_ms": 467,
-   "operators": {
-    "mci": null,
-    "irancell": null,
-    "tci": null,
-    "rightel": null
-   }
-  },
-  "e55280cbbec5": {
-   "name": "🇺🇸 US · Reality",
-   "country": "US",
-   "category": "reality",
-   "github_ms": 479,
-   "operators": {
-    "mci": null,
-    "irancell": null,
-    "tci": null,
-    "rightel": null
-   }
-  },
-  "d75e40f5ea86": {
-   "name": "🇫🇮 FI · TLS",
-   "country": "FI",
-   "category": "other",
-   "github_ms": 628,
-   "operators": {
-    "mci": null,
-    "irancell": null,
-    "tci": null,
-    "rightel": null
-   }
-  },
-  "0dabae749a31": {
+  "c865009faf4f": {
    "name": "🇳🇱 NL · Reality",
    "country": "NL",
    "category": "reality",
-   "github_ms": 641,
-   "operators": {
-    "mci": null,
-    "irancell": null,
-    "tci": null,
-    "rightel": null
-   }
-  },
-  "6c4a459cb373": {
-   "name": "🇸🇬 SG · Reality",
-   "country": "SG",
-   "category": "reality",
-   "github_ms": 697,
-   "operators": {
-    "mci": null,
-    "irancell": null,
-    "tci": null,
-    "rightel": null
-   }
-  },
-  "c1950fc4b068": {
-   "name": "🇵🇱 PL · TLS",
-   "country": "PL",
-   "category": "grpc",
-   "github_ms": 732,
-   "operators": {
-    "mci": null,
-    "irancell": null,
-    "tci": null,
-    "rightel": null
-   }
-  },
-  "c992a768e8ef": {
-   "name": "🇹🇷 TR · Reality",
-   "country": "TR",
-   "category": "reality",
-   "github_ms": 904,
-   "operators": {
-    "mci": null,
-    "irancell": null,
-    "tci": null,
-    "rightel": null
-   }
-  },
-  "09993390a333": {
-   "name": "🇮🇹 IT · Reality",
-   "country": "IT",
-   "category": "reality",
-   "github_ms": 1499,
-   "operators": {
-    "mci": null,
-    "irancell": null,
-    "tci": null,
-    "rightel": null
-   }
-  },
-  "0e2c9a3f4517": {
-   "name": "🇳🇱 NL · Reality",
-   "country": "NL",
-   "category": "reality",
-   "github_ms": 2374,
-   "operators": {
-    "mci": null,
-    "irancell": null,
-    "tci": null,
-    "rightel": null
-   }
-  },
-  "ac87d21887a5": {
-   "name": "🇯🇵 JP · Reality",
-   "country": "JP",
-   "category": "reality",
-   "github_ms": 3830,
+   "github_ms": 423,
    "operators": {
     "mci": null,
     "irancell": null,
@@ -283,7 +115,7 @@
    "name": "🇸🇪 SE · Reality",
    "country": "SE",
    "category": "reality",
-   "github_ms": 6568,
+   "github_ms": 480,
    "operators": {
     "mci": null,
     "irancell": null,
@@ -291,11 +123,155 @@
     "rightel": null
    }
   },
-  "a3dd727ff758": {
+  "0e2c9a3f4517": {
+   "name": "🇳🇱 NL · Reality",
+   "country": "NL",
+   "category": "reality",
+   "github_ms": 520,
+   "operators": {
+    "mci": null,
+    "irancell": null,
+    "tci": null,
+    "rightel": null
+   }
+  },
+  "6c4a459cb373": {
+   "name": "🇸🇬 SG · Reality",
+   "country": "SG",
+   "category": "reality",
+   "github_ms": 543,
+   "operators": {
+    "mci": null,
+    "irancell": null,
+    "tci": null,
+    "rightel": null
+   }
+  },
+  "1d39656f116d": {
+   "name": "🇩🇪 DE · CDN",
+   "country": "DE",
+   "category": "cdn-ws",
+   "github_ms": 558,
+   "operators": {
+    "mci": null,
+    "irancell": null,
+    "tci": null,
+    "rightel": null
+   }
+  },
+  "0dabae749a31": {
+   "name": "🇳🇱 NL · Reality",
+   "country": "NL",
+   "category": "reality",
+   "github_ms": 592,
+   "operators": {
+    "mci": null,
+    "irancell": null,
+    "tci": null,
+    "rightel": null
+   }
+  },
+  "e78c1d2c9b17": {
+   "name": "🇩🇪 DE · TLS",
+   "country": "DE",
+   "category": "grpc",
+   "github_ms": 616,
+   "operators": {
+    "mci": null,
+    "irancell": null,
+    "tci": null,
+    "rightel": null
+   }
+  },
+  "f5586c245e09": {
+   "name": "🇺🇸 US · Reality",
+   "country": "US",
+   "category": "reality",
+   "github_ms": 632,
+   "operators": {
+    "mci": null,
+    "irancell": null,
+    "tci": null,
+    "rightel": null
+   }
+  },
+  "d75e40f5ea86": {
+   "name": "🇫🇮 FI · TLS",
+   "country": "FI",
+   "category": "other",
+   "github_ms": 721,
+   "operators": {
+    "mci": null,
+    "irancell": null,
+    "tci": null,
+    "rightel": null
+   }
+  },
+  "c992a768e8ef": {
+   "name": "🇹🇷 TR · Reality",
+   "country": "TR",
+   "category": "reality",
+   "github_ms": 1027,
+   "operators": {
+    "mci": null,
+    "irancell": null,
+    "tci": null,
+    "rightel": null
+   }
+  },
+  "bf6aed3417ea": {
+   "name": "🇹🇷 TR · Reality",
+   "country": "TR",
+   "category": "reality",
+   "github_ms": 1985,
+   "operators": {
+    "mci": null,
+    "irancell": null,
+    "tci": null,
+    "rightel": null
+   }
+  },
+  "aef796bc8fc6": {
+   "name": "🇫🇮 FI · Reality",
+   "country": "FI",
+   "category": "reality",
+   "github_ms": 3259,
+   "operators": {
+    "mci": null,
+    "irancell": null,
+    "tci": null,
+    "rightel": null
+   }
+  },
+  "5c7b957d278b": {
    "name": "🇩🇪 DE · Reality",
    "country": "DE",
    "category": "reality",
-   "github_ms": 7800,
+   "github_ms": 4731,
+   "operators": {
+    "mci": null,
+    "irancell": null,
+    "tci": null,
+    "rightel": null
+   }
+  },
+  "e55280cbbec5": {
+   "name": "🇺🇸 US · Reality",
+   "country": "US",
+   "category": "reality",
+   "github_ms": 4815,
+   "operators": {
+    "mci": null,
+    "irancell": null,
+    "tci": null,
+    "rightel": null
+   }
+  },
+  "ac87d21887a5": {
+   "name": "🇯🇵 JP · Reality",
+   "country": "JP",
+   "category": "reality",
+   "github_ms": 5786,
    "operators": {
     "mci": null,
     "irancell": null,
