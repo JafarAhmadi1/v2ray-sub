@@ -1,2 +1,2 @@
 vless://adbd32cd-5086-413b-bb93-66b01ac33f7c@179.254.166.6:443?mode=gun&security=tls&encryption=none&insecure=0&fp=firefox&type=grpc&serviceName=/grpc.reflection.v1alpha.ServerReflection/ServerReflectionInfo/&allowInsecure=0&sni=voucherportal.cleanfoodshop.org#%F0%9F%87%A9%F0%9F%87%AA%20DE%20%C2%B7%20TLS
-vless://8344360f-0349-4784-a19f-33fd92e89389@104.18.53.172:8443?mode=gun&security=tls&encryption=none&fp=chrome&type=grpc&serviceName=v3-direct&allowInsecure=0&sni=sync.2ml.bid#%F0%9F%87%BA%F0%9F%87%B8%20US%20%C2%B7%20TLS
+vless://c23c9520-ae93-4380-8328-921fd7bedc5f@45.145.56.45:443?security=tls&sni=45.145.56.78&alpn=http/1.1&fp=edge&type=grpc&packetEncoding=xudp&encryption=none#%F0%9F%87%A9%F0%9F%87%AA%20DE%20%C2%B7%20TLS
